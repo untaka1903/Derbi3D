@@ -1,0 +1,12 @@
+DERBİ BALL 3D - EXE ve APK alma (bilgisayara program kurmadan)
+
+1. Oyun kodunu "oyun.html" adıyla bu klasöre kaydet (Not Defteri > Farklı Kaydet > Kodlama: UTF-8).
+2. github.com'da ücretsiz hesap aç, "New repository" ile yeni depo oluştur.
+3. "uploading an existing file" bağlantısına tıkla, bu klasörün İÇİNDEKİ her şeyi sürükle, "Commit changes" de.
+4. Depoda .github/workflows/build.yml yoksa: Add file > Create new file, ad olarak
+   .github/workflows/build.yml yaz, dosyanın içeriğini yapıştır, kaydet.
+5. "Actions" sekmesi > "EXE ve APK olustur". Yeşil tik çıkınca çalışmaya tıkla,
+   en alttaki "Artifacts" kısmından DerbiBall-EXE ve DerbiBall-APK dosyalarını indir (zip olarak iner).
+
+Not: Windows "bilinmeyen yayıncı" uyarısı verirse: Ek bilgi > Yine de çalıştır.
+Telefonda APK için "bilinmeyen kaynaklardan yükleme" izni gerekir.

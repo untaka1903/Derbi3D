@@ -1,0 +1,21 @@
+{
+  "name": "derbi-ball-3d",
+  "productName": "Derbi Ball 3D",
+  "version": "1.0.0",
+  "author": "UnT@K@",
+  "main": "main.js",
+  "devDependencies": {
+    "three": "0.128.0",
+    "electron": "33.4.11",
+    "electron-builder": "25.1.8",
+    "@capacitor/core": "7.0.0",
+    "@capacitor/cli": "7.0.0",
+    "@capacitor/android": "7.0.0"
+  },
+  "build": {
+    "appId": "com.untaka.derbiball",
+    "files": ["main.js", "www/**/*"],
+    "win": { "target": "portable" },
+    "portable": { "artifactName": "DerbiBall3D.exe" }
+  }
+}
